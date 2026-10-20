@@ -3,7 +3,7 @@ name: Scott Stauffer
 title: Product Software Development Lead
 location: Oklahoma City, OK
 summary: Dev lead with a proven record of cultivating innovation, organization-wide technical leadership, and building rockstar dev teams.
-tags: [csharp, java, sql, rabbitmq, azure, aws, oracle, boomi, distributed-systems, solutioning, govcon, deltek, ai-agents, interpreter-design, dotnet, typescript]
+tags: [csharp, java, sql, rabbitmq, azure, aws, oracle, boomi, distributed-systems, solutioning, govcon, deltek, ai-agents, interpreter-design, dotnet, typescript, mcp]
 open_to: [consulting, speaking, advisory]
 ---
 
@@ -132,6 +132,11 @@ Kiwi is a modern, lightweight scripting language built for expressiveness and ut
 [https://github.com/fuseraft/compendium](https://github.com/fuseraft/compendium)
 
 Connects AI agents to the documents an enterprise already has (SharePoint, Confluence, markdown wikis) and turns them into a living, agent-curated knowledge catalog of its architecture, systems, and business processes. Every concept is a plain markdown file in the Open Knowledge Format, kept in git, with provenance and staleness fields so an agent-maintained catalog stays honest.
+
+### sql-mcp
+[https://github.com/fuseraft/sql-mcp](https://github.com/fuseraft/sql-mcp)
+
+A Model Context Protocol server, written in .NET, that lets AI agents read SQL Server, PostgreSQL, MySQL, and Oracle databases and nothing more. Every query is validated with each database's own tokenizing rules, run in a transaction that is always rolled back, and refused outright if the login could write. Gives agents schema context (foreign keys, comments, row estimates), query plans, and size-capped results, with per-agent bearer tokens and an audit log of every call over stdio or Streamable HTTP.
 
 ### Fuseraft for VS Code
 [https://github.com/fuseraft/fuseraft-vscode](https://github.com/fuseraft/fuseraft-vscode)
