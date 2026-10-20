@@ -12,7 +12,7 @@ open_to: [consulting, speaking, advisory]
 **Product Software Development Lead** · Oklahoma City, OK  
 [scott@fuseraft.com](mailto:scott@fuseraft.com)  
 
-[GitHub](https://github.com/fuseraft) · [LinkedIn](https://linkedin.com/in/scottcstauffer/)
+[fuseraft.ai](https://fuseraft.ai/) · [GitHub](https://github.com/fuseraft) · [LinkedIn](https://linkedin.com/in/scottcstauffer/)
 
 ---
 
