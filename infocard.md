@@ -121,7 +121,7 @@ A small, safe-by-default coding agent for the terminal, written in .NET. One mod
 ### Fuseraft CLI
 [https://github.com/fuseraft/fuseraft-cli](https://github.com/fuseraft/fuseraft-cli)
 
-A .NET multi-agent orchestration framework built on Microsoft Agent Framework and Microsoft.Extensions.AI. Define a team of AI agents in a YAML config and coordinate them across keyword routing, explicit state machine routing, LLM-based selection, or fully autonomous Magentic orchestration. Enforces mechanical progress guarantees using deterministic validators and change tracking. Works with Anthropic, xAI, OpenAI, Azure OpenAI, Ollama, and any OpenAI-compatible provider.
+A model-agnostic coding agent for the terminal, built in .NET on Microsoft Agent Framework. Run `fuseraft` to chat with a model that reads and edits files, runs shell commands, searches the codebase, and uses git, with approvals and a sandbox on by default and resumable sessions. When one agent isn't enough, it scales into multi-agent pipelines defined in YAML (keyword, state machine, LLM-selected, or Magentic orchestration), where deterministic validators and change tracking check that each agent did what it claimed before the pipeline advances. Works with Anthropic, xAI, OpenAI, Azure OpenAI, Ollama, and any OpenAI-compatible provider.
 
 ### The Kiwi Programming Language
 [https://github.com/fuseraft/kiwi](https://github.com/fuseraft/kiwi)
@@ -141,7 +141,7 @@ A Model Context Protocol server, written in .NET, that lets AI agents read SQL S
 ### Fuseraft for VS Code
 [https://github.com/fuseraft/fuseraft-vscode](https://github.com/fuseraft/fuseraft-vscode)
 
-VS Code extension for running and managing Fuseraft multi-agent orchestrations without leaving the editor. Includes an interactive REPL chat panel with streaming responses and tool call badges, a task runner, session/config/context management views, CodeLens actions, and full JSON Schema IntelliSense for Fuseraft config files.
+An open-source coding agent for VS Code that works with any model, built on the fuseraft CLI. Its chat panel matches the CLI's full-screen REPL: streamed thinking and timed tool calls, approvals that open a real diff before a file is written, image paste, and a Chats sidebar for switching between conversations. Supports Anthropic, OpenAI, xAI, Google, Mistral, DeepSeek, Ollama, or a custom endpoint, with API keys kept in the OS keychain.
 
 ### Skills
 [https://github.com/fuseraft/skills](https://github.com/fuseraft/skills)
