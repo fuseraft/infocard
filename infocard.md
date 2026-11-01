@@ -3,7 +3,7 @@ name: Scott Stauffer
 title: Product Software Development Lead
 location: Oklahoma City, OK
 summary: Dev lead with a proven record of cultivating innovation, organization-wide technical leadership, and building rockstar dev teams.
-tags: [csharp, java, sql, rabbitmq, azure, aws, oracle, boomi, distributed-systems, solutioning, govcon, deltek, ai-agents, interpreter-design, dotnet, typescript, mcp]
+tags: [csharp, java, sql, rabbitmq, azure, aws, oracle, boomi, distributed-systems, solutioning, govcon, deltek, ai-agents, interpreter-design, dotnet, typescript, mcp, blazor]
 open_to: [consulting, speaking, advisory]
 ---
 
@@ -122,6 +122,11 @@ A small, safe-by-default coding agent for the terminal, written in .NET. One mod
 [https://github.com/fuseraft/fuseraft-cli](https://github.com/fuseraft/fuseraft-cli)
 
 A model-agnostic coding agent for the terminal, built in .NET on Microsoft Agent Framework. Run `fuseraft` to chat with a model that reads and edits files, runs shell commands, searches the codebase, and uses git, with approvals and a sandbox on by default and resumable sessions. When one agent isn't enough, it scales into multi-agent pipelines defined in YAML (keyword, state machine, LLM-selected, or Magentic orchestration), where deterministic validators and change tracking check that each agent did what it claimed before the pipeline advances. Works with Anthropic, xAI, OpenAI, Azure OpenAI, Ollama, and any OpenAI-compatible provider.
+
+### fuseraft-web
+[https://github.com/fuseraft/fuseraft-web](https://github.com/fuseraft/fuseraft-web)
+
+A web UI for the fuseraft CLI, written in .NET with Blazor. Run and watch agent sessions, chat with the fuseraft REPL, and approve what agents want to do from a browser, with an account per person: local passwords or single sign-on, each with their own fuseraft home and workspaces. It attaches to `fuseraft serve` daemons on other machines over TLS, keeps their tasks and approvals across restarts on either side, and lets admins share a daemon with the people who should use it. It drives the CLI through a versioned wire protocol rather than linking its code, so a fuseraft upgrade can't break it.
 
 ### The Kiwi Programming Language
 [https://github.com/fuseraft/kiwi](https://github.com/fuseraft/kiwi)
